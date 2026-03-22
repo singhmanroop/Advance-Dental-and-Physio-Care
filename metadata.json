@@ -1,0 +1,5 @@
+{
+  "name": "Advance Dental and Physio Care",
+  "description": "Premium healthcare clinic in Bangalore offering advanced dental and physiotherapy services.",
+  "requestFramePermissions": ["geolocation"]
+}
